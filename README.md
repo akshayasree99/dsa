@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/akshayasree99/dsa/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/akshayasree99/dsa/tree/master/0063-unique-paths-ii) |
 | [0115-distinct-subsequences](https://github.com/akshayasree99/dsa/tree/master/0115-distinct-subsequences) |
+| [0152-maximum-product-subarray](https://github.com/akshayasree99/dsa/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/akshayasree99/dsa/tree/master/0198-house-robber) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/akshayasree99/dsa/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/akshayasree99/dsa/tree/master/0435-non-overlapping-intervals) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akshayasree99/dsa/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/akshayasree99/dsa/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/akshayasree99/dsa/tree/master/0066-plus-one) |
+| [0152-maximum-product-subarray](https://github.com/akshayasree99/dsa/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/akshayasree99/dsa/tree/master/0198-house-robber) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/akshayasree99/dsa/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0334-increasing-triplet-subsequence](https://github.com/akshayasree99/dsa/tree/master/0334-increasing-triplet-subsequence) |
