@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akshayasree99/dsa/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/akshayasree99/dsa/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/akshayasree99/dsa/tree/master/0066-plus-one) |
+| [0128-longest-consecutive-sequence](https://github.com/akshayasree99/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/akshayasree99/dsa/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/akshayasree99/dsa/tree/master/0198-house-robber) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/akshayasree99/dsa/tree/master/0329-longest-increasing-path-in-a-matrix) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/akshayasree99/dsa/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/akshayasree99/dsa/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/akshayasree99/dsa/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/akshayasree99/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0904-fruit-into-baskets](https://github.com/akshayasree99/dsa/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/akshayasree99/dsa/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/akshayasree99/dsa/tree/master/0992-subarrays-with-k-different-integers) |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/akshayasree99/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/akshayasree99/dsa/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/akshayasree99/dsa/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/akshayasree99/dsa/tree/master/2812-find-the-safest-path-in-a-grid) |
