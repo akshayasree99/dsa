@@ -2,11 +2,10 @@ class Solution {
     public int findMin(int[] nums) {
         int s=0;
         int e=nums.length-1;
-        if(nums[0]<nums[1] && nums[0]<nums[nums.length-1]) return nums[0];
         while(s<=e){
             int m=s+(e-s)/2;
             if(m<nums.length-1 && nums[m]>nums[m+1]) return nums[m+1];
-            if(m>0 && nums[m]>nums[m-1]) return nums[m];
+            if(m>0 && nums[m]<nums[m-1]) return nums[m];
             if(nums[m]<nums[e]) e=m-1;
             else s=m+1;
         }
