@@ -12,3 +12,13 @@ class Solution {
         return nums[0];
     }
 }
+
+/*
+
+1. check neighbours of middle , if immediate right is small , then that is ans
+2. if left of middle is big then middle is ans 
+3. if middle is small then end , ans is somewhere right side
+4. else if middle is greater than end , ans is at left side
+5. if everything is sorted already , return nums[0] 
+
+*/
