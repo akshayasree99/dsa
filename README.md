@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akshayasree99/dsa/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/akshayasree99/dsa/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/akshayasree99/dsa/tree/master/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/akshayasree99/dsa/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/akshayasree99/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/akshayasree99/dsa/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/akshayasree99/dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/akshayasree99/dsa/tree/master/0063-unique-paths-ii) |
+| [0074-search-a-2d-matrix](https://github.com/akshayasree99/dsa/tree/master/0074-search-a-2d-matrix) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/akshayasree99/dsa/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0835-image-overlap](https://github.com/akshayasree99/dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/akshayasree99/dsa/tree/master/0994-rotting-oranges) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/akshayasree99/dsa/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/akshayasree99/dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/akshayasree99/dsa/tree/master/0162-find-peak-element) |
 | [0875-koko-eating-bananas](https://github.com/akshayasree99/dsa/tree/master/0875-koko-eating-bananas) |
